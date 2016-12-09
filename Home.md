@@ -2,8 +2,11 @@ UD statistics
 
 Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 
-|ADJ|AFX|_|590|
+** Parts of speech and detailed list (UPOS)
+
+|XPOS|UPOS|FEAT|FREQ|
 |---|---|---|---:|
+|ADJ|AFX|_|591|
 ||JJ|_|57|
 ||JJH|Case=Gen\|Degree=Pos\|Gender=Fem\|Number=Sing\|Variant=Brev|2|
 |||Degree=Pos\|Gender=Fem\|Number=Sing\|Variant=Brev|1249|
@@ -64,7 +67,6 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 |||Case=Nom\|Degree=Sup\|Gender=Masc\|Number=Sing|75|
 |||Case=Nom\|Degree=Sup\|Gender=Neut\|Number=Sing|61|
 |||Case=Nom\|Degree=Sup\|Number=Plur|78|
-||NN|_|1|
 ||ORD|_|2|
 |||Animacy=Anim\|Case=Acc\|Degree=Pos\|Gender=Masc\|Number=Sing|24|
 |||Animacy=Anim\|Case=Acc\|Degree=Pos\|Number=Plur|4|
@@ -93,8 +95,7 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 |||Case=Nom\|Degree=Pos\|Gender=Neut\|Number=Sing|152|
 |||Case=Nom\|Degree=Pos\|Number=Plur|127|
 |ADP|IN|_|99246|
-|ADV|AFX|_|129|
-|||Degree=Cmp|1|
+|ADV|AFX|_|130|
 ||RB|_|9|
 |||Degree=Pos|42087|
 ||RBR|Degree=Cmp|2966|
