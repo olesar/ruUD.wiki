@@ -4,7 +4,7 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 
 ## Parts of speech (XPOS)
 
-|XPOS|UPOS|FEAT|FREQ|
+|XPOS|description|FREQ|
 |---|---|---|---:|
 |ADJ|adjective|108585|
 |ADP|preposition|99246|
@@ -20,7 +20,7 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 |PROPN|proper noun|39191|
 |PUNCT|punctuation mark|196240|
 |SCONJ|conjunction (subj.)|18664|
-|SYM||symbol|945|
+|SYM|symbol|945|
 |VERB|verb|124385|
 |X|unknown|41|
 
