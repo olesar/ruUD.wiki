@@ -4,25 +4,25 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 
 ## Parts of speech (XPOS)
 
-|XPOS|FREQ|
-|---|---:|
-|ADJ|108585|
-|ADP|99246|
-|ADV|55155|
-|AUX|7509|
-|CONJ|38947|
-|DET|25627|
-|INTJ|104|
-|NOUN|261376|
-|NUM|13928|
-|PART|33808|
-|PRON|45810|
-|PROPN|39191|
-|PUNCT|196240|
-|SCONJ|18664|
-|SYM|945|
-|VERB|124385|
-|X|41|
+|XPOS|UPOS|FEAT|FREQ|
+|---|---|---|---:|
+|ADJ|adjective|108585|
+|ADP|preposition|99246|
+|ADV|adverb|55155|
+|AUX|auxiliary verb|7509|
+|CONJ|conjunction (conj.)|38947|
+|DET|determinant|25627|
+|INTJ|interjection|104|
+|NOUN|noun|261376|
+|NUM|numeral|13928|
+|PART|particle|33808|
+|PRON|pronoun|45810|
+|PROPN|proper noun|39191|
+|PUNCT|punctuation mark|196240|
+|SCONJ|conjunction (subj.)|18664|
+|SYM||symbol|945|
+|VERB|verb|124385|
+|X|unknown|41|
 
 ## Parts of speech and detailed list (UPOS)
 
