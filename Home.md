@@ -3,7 +3,7 @@ UD statistics
 Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 
 |ADJ|AFX|_|590|
-|---|:---:|---:|---:|
+|---|---|---|---:|
 ||JJ|_|57|
 ||JJH|Case=Gen\|Degree=Pos\|Gender=Fem\|Number=Sing\|Variant=Brev|2|
 |||Degree=Pos\|Gender=Fem\|Number=Sing\|Variant=Brev|1249|
@@ -93,9 +93,7 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 |||Case=Nom\|Degree=Pos\|Gender=Neut\|Number=Sing|152|
 |||Case=Nom\|Degree=Pos\|Number=Plur|127|
 |ADP|IN|_|99246|
-|---|:---:|---:|---:|
 |ADV|AFX|_|129|
-|---|:---:|---:|---:|
 |||Degree=Cmp|1|
 ||RB|_|9|
 |||Degree=Pos|42087|
@@ -106,7 +104,6 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 ||UH|Degree=Pos|6770|
 ||WRB|Degree=Pos|2936|
 |AUX|VB|Aspect=Imp\|VerbForm=Inf|712|
-|---|:---:|---:|---:|
 ||VBC|Aspect=Imp\|Gender=Fem\|Mood=Ind\|Number=Sing\|Tense=Past\|VerbForm=Fin\|Voice=Act|918|
 |||Aspect=Imp\|Gender=Masc\|Mood=Ind\|Number=Sing\|Tense=Past\|VerbForm=Fin\|Voice=Act|1515|
 |||Aspect=Imp\|Gender=Neut\|Mood=Ind\|Number=Sing\|Tense=Past\|VerbForm=Fin\|Voice=Act|1155|
@@ -129,9 +126,7 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 |||Aspect=Imp\|Case=Nom\|Gender=Masc\|Number=Sing\|Tense=Past\|VerbForm=Part\|Voice=Act|2|
 |||Aspect=Imp\|Case=Nom\|Number=Plur\|Tense=Past\|VerbForm=Part\|Voice=Act|2|
 |CONJ|CC|_|38947|
-|---|:---:|---:|---:|
 |DET|DT|Animacy=Anim\|Case=Acc\|Gender=Masc\|Number=Sing|41|
-|---|:---:|---:|---:|
 |||Animacy=Anim\|Case=Acc\|Number=Plur|96|
 |||Animacy=Inan\|Case=Acc\|Gender=Masc\|Number=Sing|900|
 |||Animacy=Inan\|Case=Acc\|Number=Plur|992|
@@ -211,9 +206,7 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 |||Case=Nom\|Gender=Neut\|Number=Sing|41|
 |||Case=Nom\|Number=Plur|107|
 |INTJ|ITJ|_|104|
-|---|:---:|---:|---:|
 |NOUN|AFX|_|6|
-|---|:---:|---:|---:|
 |||Animacy=Anim\|Case=Nom\|Gender=Masc\|Number=Sing|10|
 |||Animacy=Inan\|Case=Nom\|Gender=Fem\|Number=Plur|2|
 |||Animacy=Inan\|Case=Nom\|Gender=Fem\|Number=Sing|9|
@@ -300,7 +293,6 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 |||Animacy=Inan\|Case=Ins\|Gender=Masc\|Number=Sing|124|
 |||Animacy=Inan\|Case=Ins\|Gender=Neut\|Number=Sing|140|
 |NUM|AFX|_|65|
-|---|:---:|---:|---:|
 ||CD|_|3|
 |||Animacy=Anim\|Case=Acc|34|
 |||Animacy=Anim\|Case=Acc\|Gender=Fem|2|
@@ -380,12 +372,10 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 ||WDT|Case=Acc|49|
 |||Case=Nom|74|
 |PART|NEG|_|13983|
-|---|:---:|---:|---:|
 ||RB|_|3471|
 ||RP|_|2454|
 ||UH|_|13900|
 |PRON|DT|_|3|
-|---|:---:|---:|---:|
 |||Animacy=Anim\|Case=Acc\|Gender=Masc\|Number=Sing|52|
 |||Animacy=Anim\|Case=Acc\|Number=Plur|111|
 |||Animacy=Anim\|Case=Dat\|Gender=Masc\|Number=Sing|84|
@@ -517,7 +507,6 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 |||Case=Nom\|Gender=Neut\|Number=Sing|184|
 |||Case=Nom\|Number=Plur|1060|
 |PROPN|AFX|Animacy=Anim\|Case=Nom\|Gender=Fem\|Number=Sing|1|
-|---|:---:|---:|---:|
 |||Animacy=Anim\|Case=Nom\|Gender=Masc\|Number=Sing|15|
 |||Animacy=Inan\|Case=Nom\|Gender=Fem\|Number=Sing|3|
 |||Animacy=Inan\|Case=Nom\|Gender=Masc\|Number=Sing|36|
@@ -588,7 +577,6 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 |||Animacy=Inan\|Case=Nom\|Gender=Neut\|Number=Sing|329|
 |||Animacy=Inan\|Case=Nom\|Number=Plur|57|
 |PUNCT|-APOSTR-|_|1|
-|---|:---:|---:|---:|
 ||-COLON-|_|4424|
 ||-COMMA-|_|87057|
 ||-LRB-|_|3378|
@@ -599,11 +587,8 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 ||HYPH|_|15814|
 ||NFP|_|50|
 |SCONJ|IN|_|18664|
-|---|:---:|---:|---:|
 |SYM|SYM|_|945|
-|---|:---:|---:|---:|
 |VERB|NEG|_|26|
-|---|:---:|---:|---:|
 ||PRED|Animacy=Anim\|Case=Dat\|Gender=Masc\|Number=Sing|1|
 |||Animacy=Inan\|Case=Gen\|Gender=Neut\|Number=Sing|4|
 |||Animacy=Inan\|Case=Nom\|Gender=Fem\|Number=Sing|1|
@@ -821,4 +806,4 @@ Russian-SynTagRus (v.1.4 manual)  Created: 9 Dec 2016
 |||Aspect=Perf\|Case=Nom\|Number=Plur\|Tense=Past\|VerbForm=Part\|Voice=Act|204|
 |||Aspect=Perf\|Case=Nom\|Number=Plur\|Tense=Past\|VerbForm=Part\|Voice=Pass|587|
 |X|X|_|41|
-|---|:---:|---:|---:|
+
